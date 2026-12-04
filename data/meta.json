@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T21:45:39.429Z",
-  "nextRefreshAt": "2026-12-03T22:10:00.000Z",
+  "generatedAt": "2026-12-04T11:13:53.860Z",
+  "nextRefreshAt": "2026-12-04T22:10:00.000Z",
   "timezone": "Asia/Shanghai",
-  "upstreamUpdatedAt": "2026-12-02T00:00:00.000Z",
+  "upstreamUpdatedAt": "2026-12-03T00:00:00.000Z",
   "fx": {
     "usdCny": 6.6587,
     "source": "api.frankfurter.dev",
@@ -10,13 +10,13 @@
     "status": "ok"
   },
   "stats": {
-    "rankedModels": 399,
+    "rankedModels": 400,
     "apiModels": 1223,
     "plans": 40,
     "vendors": 35,
-    "domesticModels": 124,
+    "domesticModels": 125,
     "globalModels": 275,
-    "openWeights": 244,
+    "openWeights": 245,
     "freeApiModels": 53,
     "medianOutputPrice": 1.101,
     "cheapestDomesticPlan": {
@@ -40,7 +40,7 @@
       "name": "LMArena Leaderboard",
       "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
       "status": "ok",
-      "checkedAt": "2026-12-03T21:45:39.334Z",
+      "checkedAt": "2026-12-04T11:13:53.760Z",
       "note": "文本 / 代码 / Agent 三个社区盲测榜；CC BY 4.0；经 HF 镜像抓取"
     },
     {
@@ -48,7 +48,7 @@
       "name": "LiteLLM Model Prices",
       "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
       "status": "ok",
-      "checkedAt": "2026-12-03T21:45:39.070Z",
+      "checkedAt": "2026-12-04T11:13:53.395Z",
       "note": "单模型公开标价、上下文、模态与工具能力；MIT；按模型去重"
     },
     {
@@ -56,7 +56,7 @@
       "name": "USD → CNY 汇率",
       "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=CNY",
       "status": "ok",
-      "checkedAt": "2026-12-03T21:45:39.429Z",
+      "checkedAt": "2026-12-04T11:13:53.860Z",
       "note": "1 USD ≈ 6.6587 CNY（api.frankfurter.dev，ECB 参考汇率）"
     },
     {
@@ -64,7 +64,7 @@
       "name": "Pelican SVG Drawings",
       "url": "https://huggingface.co/datasets/sergiopaniego/pelican-svg-drawings",
       "status": "ok",
-      "checkedAt": "2026-12-03T21:45:39.256Z",
+      "checkedAt": "2026-12-04T11:13:53.599Z",
       "note": "7 个模型 × 约 20 次鹈鹕 SVG；Apache-2.0"
     },
     {
