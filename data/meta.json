@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-19T01:37:48.661Z",
-  "nextRefreshAt": "2026-12-19T22:10:00.000Z",
+  "generatedAt": "2026-12-20T01:23:38.174Z",
+  "nextRefreshAt": "2026-12-20T22:10:00.000Z",
   "timezone": "Asia/Shanghai",
-  "upstreamUpdatedAt": "2026-12-17T00:00:00.000Z",
+  "upstreamUpdatedAt": "2026-12-18T00:00:00.000Z",
   "fx": {
     "usdCny": 6.7038,
     "source": "api.frankfurter.dev",
@@ -10,13 +10,13 @@
     "status": "ok"
   },
   "stats": {
-    "rankedModels": 406,
-    "apiModels": 1268,
+    "rankedModels": 409,
+    "apiModels": 1269,
     "plans": 40,
     "vendors": 60,
-    "domesticModels": 125,
-    "globalModels": 281,
-    "openWeights": 247,
+    "domesticModels": 126,
+    "globalModels": 283,
+    "openWeights": 249,
     "freeApiModels": 54,
     "medianOutputPrice": 1.1,
     "cheapestDomesticPlan": {
@@ -27,10 +27,10 @@
     "topModel": {
       "name": "GPT-6.3 Astra",
       "vendor": "OpenAI",
-      "score": 1545.99
+      "score": 1545.25
     },
     "platformVendors": 37,
-    "arenaModels": 373,
+    "arenaModels": 374,
     "pelicanModels": 7,
     "pelicanSamples": 139
   },
@@ -40,7 +40,7 @@
       "name": "LMArena Leaderboard",
       "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
       "status": "ok",
-      "checkedAt": "2026-12-19T01:37:48.530Z",
+      "checkedAt": "2026-12-20T01:23:38.073Z",
       "note": "文本 / 代码 / Agent 三个社区盲测榜；CC BY 4.0；经 HF 镜像抓取"
     },
     {
@@ -48,7 +48,7 @@
       "name": "LiteLLM Model Prices",
       "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
       "status": "ok",
-      "checkedAt": "2026-12-19T01:37:47.949Z",
+      "checkedAt": "2026-12-20T01:23:37.631Z",
       "note": "单模型公开标价、上下文、模态与工具能力；MIT；按模型去重"
     },
     {
@@ -56,7 +56,7 @@
       "name": "USD → CNY 汇率",
       "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=CNY",
       "status": "ok",
-      "checkedAt": "2026-12-19T01:37:48.661Z",
+      "checkedAt": "2026-12-20T01:23:38.174Z",
       "note": "1 USD ≈ 6.7038 CNY（api.frankfurter.dev，ECB 参考汇率）"
     },
     {
@@ -64,7 +64,7 @@
       "name": "Pelican SVG Drawings",
       "url": "https://huggingface.co/datasets/sergiopaniego/pelican-svg-drawings",
       "status": "ok",
-      "checkedAt": "2026-12-19T01:37:48.123Z",
+      "checkedAt": "2026-12-20T01:23:37.834Z",
       "note": "7 个模型 × 约 20 次鹈鹕 SVG；Apache-2.0"
     },
     {
