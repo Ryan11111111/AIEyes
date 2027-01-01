@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-31T02:59:55.163Z",
-  "nextRefreshAt": "2026-12-31T22:10:00.000Z",
+  "generatedAt": "2027-01-01T03:09:55.722Z",
+  "nextRefreshAt": "2027-01-01T22:10:00.000Z",
   "timezone": "Asia/Shanghai",
   "upstreamUpdatedAt": "2026-12-29T00:00:00.000Z",
   "fx": {
-    "usdCny": 6.6621,
+    "usdCny": 6.6665,
     "source": "api.frankfurter.dev",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": "ok"
   },
   "stats": {
     "rankedModels": 414,
-    "apiModels": 1306,
+    "apiModels": 1363,
     "plans": 40,
     "vendors": 60,
     "domesticModels": 128,
     "globalModels": 286,
     "openWeights": 251,
     "freeApiModels": 57,
-    "medianOutputPrice": 1.128,
+    "medianOutputPrice": 1.2,
     "cheapestDomesticPlan": {
       "product": "百度千帆 Token Plan",
       "price": 9.9,
@@ -40,7 +40,7 @@
       "name": "LMArena Leaderboard",
       "url": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
       "status": "ok",
-      "checkedAt": "2026-12-31T02:59:55.043Z",
+      "checkedAt": "2027-01-01T03:09:55.625Z",
       "note": "文本 / 代码 / Agent 三个社区盲测榜；CC BY 4.0；经 HF 镜像抓取"
     },
     {
@@ -48,7 +48,7 @@
       "name": "LiteLLM Model Prices",
       "url": "https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json",
       "status": "ok",
-      "checkedAt": "2026-12-31T02:59:54.685Z",
+      "checkedAt": "2027-01-01T03:09:55.206Z",
       "note": "单模型公开标价、上下文、模态与工具能力；MIT；按模型去重"
     },
     {
@@ -56,15 +56,15 @@
       "name": "USD → CNY 汇率",
       "url": "https://api.frankfurter.dev/v1/latest?base=USD&symbols=CNY",
       "status": "ok",
-      "checkedAt": "2026-12-31T02:59:55.163Z",
-      "note": "1 USD ≈ 6.6621 CNY（api.frankfurter.dev，ECB 参考汇率）"
+      "checkedAt": "2027-01-01T03:09:55.722Z",
+      "note": "1 USD ≈ 6.6665 CNY（api.frankfurter.dev，ECB 参考汇率）"
     },
     {
       "id": "pelican",
       "name": "Pelican SVG Drawings",
       "url": "https://huggingface.co/datasets/sergiopaniego/pelican-svg-drawings",
       "status": "ok",
-      "checkedAt": "2026-12-31T02:59:54.859Z",
+      "checkedAt": "2027-01-01T03:09:55.431Z",
       "note": "7 个模型 × 约 20 次鹈鹕 SVG；Apache-2.0"
     },
     {
